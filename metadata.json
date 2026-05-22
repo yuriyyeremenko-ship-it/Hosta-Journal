@@ -1,0 +1,6 @@
+{
+  "name": "Hosta Garden Journal",
+  "description": "A beautiful visual gardening journal and catalog to track your hostas, wishlists, and lineage trees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
